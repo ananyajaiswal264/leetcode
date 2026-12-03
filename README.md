@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ananyajaiswal264/leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/ananyajaiswal264/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/ananyajaiswal264/leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/ananyajaiswal264/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/ananyajaiswal264/leetcode/tree/master/1920-build-array-from-permutation) |
 ## Two Pointers
 |  |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/ananyajaiswal264/leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/ananyajaiswal264/leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/ananyajaiswal264/leetcode/tree/master/1020-number-of-enclaves) |
+| [1672-richest-customer-wealth](https://github.com/ananyajaiswal264/leetcode/tree/master/1672-richest-customer-wealth) |
 ## Dancing Links
 |  |
 | ------- |

@@ -1,15 +1,16 @@
 class Solution {
 public:
     bool isAnagram(string s, string t) {
-        int m =s.length(),n =t.length();
+        int m =s.length(),n=t.length();
         if(m!=n) return false;
         unordered_map<char,int>mp;
-        for(auto c:s){
-            mp[c]++;
+        for(char ch:s){
+            mp[ch]++;
         }
-        for(auto c :t){
-            mp[c]--;
-            if(mp[c]<0) return false;
+        for(char ch:t){
+            mp[ch]--;
+            if(mp[ch]<0) return false;
+            
         }
         return true;
         

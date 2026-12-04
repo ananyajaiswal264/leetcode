@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/ananyajaiswal264/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ananyajaiswal264/leetcode/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ananyajaiswal264/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/ananyajaiswal264/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/ananyajaiswal264/leetcode/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/ananyajaiswal264/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/ananyajaiswal264/leetcode/tree/master/0137-single-number-ii) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/ananyajaiswal264/leetcode/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/ananyajaiswal264/leetcode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/ananyajaiswal264/leetcode/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/ananyajaiswal264/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/ananyajaiswal264/leetcode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/ananyajaiswal264/leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/ananyajaiswal264/leetcode/tree/master/0217-contains-duplicate) |
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/ananyajaiswal264/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/ananyajaiswal264/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/ananyajaiswal264/leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ananyajaiswal264/leetcode/tree/master/0547-number-of-provinces) |
